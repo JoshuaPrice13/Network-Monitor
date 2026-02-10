@@ -1,0 +1,11 @@
+# Network Device Monitor
+# No external dependencies required - uses only Python standard library
+#
+# Standard library modules used:
+# - subprocess (running arp command)
+# - socket (hostname resolution)
+# - json (data storage)
+# - argparse (CLI interface)
+# - datetime (timestamps)
+# - pathlib (file paths)
+# - re (regex parsing)
